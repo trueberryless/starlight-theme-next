@@ -558,7 +558,31 @@
   }
 
   .pagination-links > a > svg {
-    margin-bottom: 0.15rem;
+    background-color: currentColor;
+    height: 1.5rem;
+    margin-bottom: 0.1rem;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M10.85 7.3a1 1 0 0 1 0 1.4L5.5 14.07 4.44 13l5-5-5-5L5.5 1.94z'/%3E%3C/svg%3E")
+      center / 1rem no-repeat;
+    width: 1rem;
+  }
+
+  .pagination-links > a:hover > svg {
+    color: var(--sl-color-white);
+  }
+
+  .pagination-links[dir="ltr"] > [rel="prev"] > svg,
+  .pagination-links[dir="rtl"] > [rel="next"] > svg {
+    transform: scaleX(-1);
+  }
+
+  .pagination-links > a > svg > * {
+    display: none;
+  }
+
+  @media (forced-colors: active) {
+    .pagination-links > a > svg {
+      background-color: LinkText;
+    }
   }
 
   .pagination-links .link-title {
