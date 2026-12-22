@@ -1,5 +1,11 @@
 # starlight-theme-next
 
+## 0.5.2
+
+### Patch Changes
+
+- [#117](https://github.com/trueberryless/starlight-theme-next/pull/117) [`69b1703`](https://github.com/trueberryless/starlight-theme-next/commit/69b1703450e3668ee158dc3236fed1f2e61f9fc7) Thanks [@trueberryless](https://github.com/trueberryless)! - Fixes the position and colors of the header search button with the new Pagefind UI coming in Starlight `0.44.0`.
+
 ## 0.5.1
 
 ### Patch Changes
