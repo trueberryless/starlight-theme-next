@@ -81,24 +81,24 @@
   }
 
   @media (min-width: 800px) {
-    header.header > .header > div.sl-flex:has(site-search) {
+    header.header > .header > div.sl-flex:has(site-search, starlight-pagefind) {
       justify-self: end;
       min-width: 15rem;
     }
 
     header.header
       > .header
-      > div.sl-flex:has(site-search)
-      > site-search
-      > button {
+      > div.sl-flex
+      > :is(site-search, starlight-pagefind)
+      :is([data-open-modal], .pf-trigger-btn) {
       color: var(--sl-color-gray-1);
     }
 
     header.header
       > .header
-      > div.sl-flex:has(site-search)
-      > site-search:hover
-      > button {
+      > div.sl-flex
+      > :is(site-search, starlight-pagefind)
+      :is([data-open-modal], .pf-trigger-btn):hover {
       background-color: var(--sl-color-gray-6);
       border-color: var(--sl-color-gray-5);
       color: var(--sl-color-gray-1);

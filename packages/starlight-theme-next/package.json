@@ -34,8 +34,8 @@
     "./package.json": "./package.json"
   },
   "devDependencies": {
-    "@astrojs/starlight": "^0.42.4",
-    "astro": "^7.3.5"
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.2"
   },
   "peerDependencies": {
     "@astrojs/starlight": ">=0.42.0"
