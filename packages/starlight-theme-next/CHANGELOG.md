@@ -1,5 +1,11 @@
 # starlight-theme-next
 
+## 0.6.0
+
+### Minor Changes
+
+- [#119](https://github.com/trueberryless/starlight-theme-next/pull/119) [`7ae96df`](https://github.com/trueberryless/starlight-theme-next/commit/7ae96dfe0cf6214c2e48595e9167b7c7fb3a2af7) Thanks [@trueberryless](https://github.com/trueberryless)! - Updates the pagination arrows to match the chevrons used in the Next.js docs.
+
 ## 0.5.2
 
 ### Patch Changes
